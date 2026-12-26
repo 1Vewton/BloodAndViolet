@@ -13,15 +13,36 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "世界观/历史/黑暗五十年.md",
+                "file": "异乡人/0·开端.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "黑暗五十年"
+              "title": "0·开端"
+            }
+          },
+          {
+            "id": "5cf59ab9a9e0947b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "异乡人/0·开端.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "0·开端"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -99,7 +120,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "世界观/历史/黑暗五十年.md",
+                "file": "异乡人/0·开端.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "世界观/历史/黑暗五十年.md",
+                "file": "异乡人/0·开端.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +182,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "世界观/历史/黑暗五十年.md",
+                "file": "异乡人/0·开端.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,24 +209,33 @@
       "bases:新建数据库": false
     }
   },
-  "active": "02af7d1b43dc4b26",
+  "active": "5cf59ab9a9e0947b",
   "lastOpenFiles": [
-    "世界观/事件/地球解放战争.md",
-    "世界观/世界/现实.md",
+    "世界观/概念/灵魂.md",
+    "世界观/概念/奥泰克.md",
+    "世界观/能力/超能力.md",
+    "世界观/能力/魔法.md",
     "世界观/世界/阴影界.md",
+    "世界观/世界/现实.md",
+    "世界观/历史/黑暗五十年.md",
+    "世界观/角色/薇尔维特·卡密拉.md",
+    "世界观/角色/加西亚·特多洛瓦.md",
+    "世界观/概念",
+    "异乡人/0·开端.md",
+    "世界观/能力",
+    "世界观/未命名.md",
+    "世界观/角色/芬拉·链轮之脑.md",
+    "世界观/种族/矮人.md",
+    "世界观/事件/地球解放战争.md",
     "世界观/事件/天火降临日.md",
     "世界观/种族/全能体.md",
     "世界观/种族/吸血鬼.md",
-    "世界观/历史/黑暗五十年.md",
-    "世界观/角色/薇尔维特.md",
-    "世界观/种族/未命名.md",
     "世界观/种族/智人.md",
     "世界观/时间线.md",
     "世界观/历史",
     "世界观/种族",
     "世界观/世界",
     "世界观/角色",
-    "异乡人/0·开端.md",
     "世界观/事件",
     "世界观",
     "世界观"
